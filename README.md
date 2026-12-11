@@ -54,7 +54,7 @@ pip install opencv-python==4.9.0.80 termcolor==2.4.0 yacs==0.1.8
 
 ### Pest120
 
-This dataset will be publicly available soon.
+The Pest120 dataset is available for download from the [Pest120 v1.0 release](https://github.com/sleevewind/TAViT/releases/tag/pest120-v1.0).
 
 The file structure should look like:
 
